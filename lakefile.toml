@@ -1,0 +1,15 @@
+name = "dominationRiesz"
+version = "0.1.0"
+defaultTargets = ["DominationRiesz"]
+
+[leanOptions]
+autoImplicit = false
+
+[[require]]
+name = "banLat"
+git = "https://github.com/davidmunozlahoz/banlat.git"
+rev = "c1474816cdb0bcaef283a276be92dcf26a3dfb43"
+
+[[lean_lib]]
+name = "DominationRiesz"
+allowNonModules = true
