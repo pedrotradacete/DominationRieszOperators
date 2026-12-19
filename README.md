@@ -44,3 +44,7 @@ import DominationRiesz
 | Relate finite coverings to Fredholm operators and the essential spectral radius | [Fredholm](DominationRiesz/Fredholm.lean) and [Spectral](DominationRiesz/Spectral.lean) |
 | Prove discreteness of the nonzero spectrum and construct finite-rank spectral projections | [Approximation](DominationRiesz/Approximation.lean), [DiscreteSpectrum](DominationRiesz/DiscreteSpectrum.lean) and [Contours](DominationRiesz/Contours.lean) |
 | Apply the covering estimate to powers and let the spectral cutoff tend to zero | [DominationRiesz](DominationRiesz.lean) |
+
+## License
+
+This project is licensed under the [Apache License, Version 2.0](LICENSE).
